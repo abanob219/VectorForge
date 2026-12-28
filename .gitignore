@@ -1,0 +1,5 @@
+build/
+*.vfi
+__pycache__/
+*.pyc
+.DS_Store
